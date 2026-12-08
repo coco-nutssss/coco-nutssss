@@ -1,0 +1,12 @@
+{
+  "name": "race-results-platform",
+  "version": "1.0.0",
+  "description": "马拉松赛事成绩查询平台",
+  "main": "js/server.js",
+  "scripts": {
+    "start": "node js/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
