@@ -7,21 +7,19 @@ var myHeaders = new Headers();
         redirect: 'follow'
         };
 
-        fetch("https://coco-nutssss-production.up.railway.app/?game_id=1798&id=4788", requestOptions)
+        //获取网址上的参数
+        const params = new URLSearchParams(window.location.search);
+
+        const eventId = params.get('id'); // 4788
+        const eventName = params.get('eventName'); // 马拉松
+        const gameName = params.get('gameName'); // 杭州马拉松（培训）
+        console.log(eventId, eventName, gameName);
+
+        fetch(`/api/results/all?game_id=1798&id=${eventId}`, requestOptions)
         .then(response => response.json())
         .then(result => {
-            const allresult = result.players;
+            const allresult = result.players || [];
             console.log(allresult);
-
-            //获取网址上的参数
-            const params = new URLSearchParams(window.location.search);
-
-            const eventId = params.get('id'); // 4788
-            const eventName = params.get('eventName'); // 马拉松
-            const gameName = params.get('gameName'); // 杭州马拉松（培训）
-            console.log(eventId);
-            console.log(eventName);
-            console.log(gameName);
 
             const getBib  = item => String(item.bib  ?? '');
             const getName = item => String(item.name ?? '');
@@ -90,7 +88,7 @@ var myHeaders = new Headers();
 
                     //详细成绩
                     resbtu.onclick = function(){
-                        fetch(`https://coco-nutssss.github.io/api/athlete-detail?id=${eventId}&bib=${bib}`, requestOptions)
+                        fetch(`/api/athlete-detail?game_id=1798&id=${eventId}&bib=${bib}`, requestOptions)
                         .then(res => res.json())
                         .then(detailData => {
                             console.log(detailData);
@@ -137,7 +135,7 @@ var myHeaders = new Headers();
                                             </tr>`;
                                 }
                             });
-                            html += `</body>`;
+                            html += `</tbody>`;
                             table.innerHTML = html;
                         });
                     }
