@@ -7,7 +7,7 @@ var myHeaders = new Headers();
         redirect: 'follow'
         };
 
-        fetch("http://localhost:3006/api/results/all?game_id=1798&id=4788", requestOptions)
+        fetch("https://coco-nutssss-production.up.railway.app/?game_id=1798&id=4788", requestOptions)
         .then(response => response.json())
         .then(result => {
             const allresult = result.players;

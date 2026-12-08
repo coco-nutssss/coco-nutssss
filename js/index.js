@@ -8,7 +8,7 @@ const requestOptions = {
     redirect: 'follow'
     };
 
-fetch("https://coco-nutssss.github.io/api/events?game_id=1798")
+fetch("https://coco-nutssss-production.up.railway.app/api/events?game_id=1798")
     .then(response => response.json()) 
     .then(result => {
         console.log("获取到的数据:", result);
