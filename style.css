@@ -115,19 +115,26 @@ a{
 }
 
 .match-item {
-    background-color: white;
-    border: 3px solid #be0909;
-    padding: 15px;
-    margin-bottom: 10px;
+    display: block;              /* 关键：让 a 独占一行 */
+    background-color: #fff;
+    border: 1px solid #e5e5e5;
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 12px;
+    text-decoration: none;
+    color: inherit;
+    transition: box-shadow .2s, transform .2s;
 }
-
+.match-item:hover {
+    box-shadow: 0 4px 14px rgba(0,0,0,.08);
+    transform: translateY(-2px);
+}
 .match-name {
     font-size: 16px;
-    font-weight: bold;
+    font-weight: 600;
     color: #007a1b;
-    background-color: #faf615;
-    margin: -15px -15px 10px -15px; /* 上 -15，右 -15，下 10，左 -15 */
-    padding: 10px 15px;             
+    margin-bottom: 8px;
+    background: none;            /* 去掉荧光黄 */
 }
 
 /* 2. 下方的具体信息 */
@@ -167,7 +174,7 @@ a{
 
 th,td{
     width: 150px;
-    border: #00d5ff  2px  solid;
+    border: #e0faff  2px  solid;
     padding: 5px;   
 }
 
