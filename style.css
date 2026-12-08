@@ -1,0 +1,176 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: #f9f9f9; /* 浅灰背景，区分白色卡片 */
+    color: #333;
+}
+
+/* ================= 导航栏 ================= */
+.navbar {
+    font-size: 20px;
+    background-color: #007a1b; 
+    color: white;
+    padding: 15px 20px;
+    text-align: center; 
+    position: relative;
+}
+
+/* 因为导航栏居中了，我们把右侧的链接绝对定位到右边去，避免排版错乱 */
+.nav-links {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    font-size: 14px;
+}
+
+/* ================= 主体内容 ================= */
+.container {
+    max-width: 800px;
+    margin: 30px auto; /* 居中 */
+    padding: 0 20px;
+}
+
+/* 搜索框 */
+.head-search {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.search-container {
+    display: flex;
+    width: 400px;
+    height: 44px;
+    border-radius: 22px;   /* 半圆角 */
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1); /* 阴影*/
+}
+
+.search-container input {
+    padding: 8px 12px;
+    flex: 1;
+    outline: none;
+    border: none;
+    width: 300px;
+}
+
+.search-container button {
+    width: 70px;
+    border: none;
+    background-color: #007a1b;
+    cursor: pointer;
+}
+
+/* ===== 两个搜索框所在的行 ===== */
+.search-row {
+    display: flex;
+    gap: 16px;
+}
+
+/* ===== 单个搜索框样式 ===== */
+.search-input {
+    flex: 1;
+    height: 44px;
+    padding: 0 18px;
+    border: none;
+    border-radius: 22px;
+    background-color: #fff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    font-size: 14px;
+}
+
+/* ===== 搜索按钮样式 ===== */
+.search-btn {
+    align-self: flex-end;
+    width: 100px;
+    height: 44px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 22px;
+    background-color: #007a1b;
+    color: white;
+    cursor: pointer;
+}
+
+/* ================= 赛事列表 ================= */
+h2 {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+a{
+    text-decoration: none; 
+}
+
+.match-item {
+    background-color: white;
+    border: 3px solid #be0909;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+.match-name {
+    font-size: 16px;
+    font-weight: bold;
+    color: #007a1b;
+    background-color: #faf615;
+    margin: -15px -15px 10px -15px; /* 上 -15，右 -15，下 10，左 -15 */
+    padding: 10px 15px;             
+}
+
+/* 2. 下方的具体信息 */
+.match-info {
+    font-size: 14px;
+    color: #666;
+}
+
+.match-info2 {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.result-head{
+    margin: 20px 0 20px 0;
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.detail-res{
+    background-color: #007a1b;
+    width: 75px;
+    height: 30px;
+    border: none;
+    color: #fff;
+    margin: 10px;
+}
+
+.res-table{
+    display: none;
+    margin: 20px auto;
+    text-align: center;
+    border-collapse: collapse; /* ⭐️ 核心：把相邻单元格的边框合并成一条线 */
+}
+
+th,td{
+    width: 150px;
+    border: #00d5ff  2px  solid;
+    padding: 5px;   
+}
+
+thead{
+    background-color: #faf615;
+}

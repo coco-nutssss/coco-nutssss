@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>比赛成绩查询页</title>
+</head>
+<body>
+    <!-- 导航栏-->
+    <nav class="navbar">
+        <div class="logo"></div>
+        <div class="nav-links">
+            <a href="index.html">首页</a>
+            <a href="#">实时成绩</a>
+            <a href="#">选手名单</a>
+        </div>
+    </nav>
+    <div class="container">
+        <div class="head-scearch">
+            <div class="search-row">
+                <input id="input-bib" class="search-input" type="text" placeholder="请输入参赛号">
+                <input id="input-name" class="search-input" type="text" placeholder="请输入名字">
+            </div>
+            <button class="search-btn">搜索</button>
+        </div>
+        <div class="result">
+            <div class="result-head">成绩展示</div>
+            <div class="result-detail">请输入参赛号及名字</div>
+        </div>
+        <table class="res-table"></table>
+    </div>
+    
+<link rel="stylesheet" href="style.css">
+<script src="js/results.js" ></script>
+</body>
+</html>

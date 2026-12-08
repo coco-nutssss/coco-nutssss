@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>成绩查询首页</title>
+</head>
+<body>
+    <!-- 导航栏-->
+    <nav class="navbar">
+        <div class="logo">🏆马拉松赛事成绩查询页</div>
+        <div class="nav-links">
+            <a href="index.html">首页</a>
+            <a href="#">实时成绩</a>
+            <a href="#">选手名单</a>
+        </div>
+    </nav>
+    <!-- 主体 -->
+    <div class="container">
+        <!-- 搜索框 -->
+        <div class="head-search">
+            <div class="search-container">
+                <input type="text" placeholder="请输入文字">
+                <button>搜索</button>
+            </div>
+            <div id="show"></div>
+            <div id="detail"></div>
+        </div>
+
+        <h2>🍉赛事列表</h2>
+        <div id="matchList" class="match-item">
+            <div id="loading" class="match-name">正在加载赛事数据...</div>
+            <div id="main" class="match-info">正在加载赛事数据...</div>
+        </div>
+    </div>
+    
+
+<link rel="stylesheet" href="style.css">
+<script src="js/index.js" ></script>
+</body>
+</html>
