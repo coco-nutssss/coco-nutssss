@@ -8,7 +8,7 @@ const requestOptions = {
     redirect: 'follow'
     };
 
-fetch("http://localhost:3006/api/events?game_id=1798")
+fetch("https://coco-nutssss.github.io/api/events?game_id=1798")
     .then(response => response.json()) 
     .then(result => {
         console.log("获取到的数据:", result);
@@ -17,6 +17,7 @@ fetch("http://localhost:3006/api/events?game_id=1798")
         
         let html = "";
 
+        //遍历所有比赛项目
         events.forEach(e => {
             html += `<a href="results.html?id=${e.id}&eventName=${e.name}&gameName=${e.gameName}">
                     <div class="match-name">${e.gameName}</div>
@@ -27,16 +28,17 @@ fetch("http://localhost:3006/api/events?game_id=1798")
         });
         document.getElementById('matchList').innerHTML = html || '<p>暂无赛事数据</p>';
         
-
         let input = document.getElementsByTagName('input')[0];
         let but = document.getElementsByTagName('button')[0];
         but.onclick = function(){
+            //搜索框
             let kw = input.value.trim();
             if(kw === ''){
                 document.getElementById('matchList').innerHTML = html || '<p>暂无赛事数据</p>';
                 return;
             }
             let str = '';
+            //显示所有搜索到的比赛项目
             events.forEach(e => {
                 if(e.name.includes(kw) || String(e.id).includes(kw)){
                     str += `<a href="results.html?id=${e.id}&eventName=${e.name}&gameName=${e.gameName}">

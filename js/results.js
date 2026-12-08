@@ -56,7 +56,7 @@ var myHeaders = new Headers();
                     let ssec = String(sec).padStart(2, '0');
                     return `${shour}:${sminu}:${ssec}`;
                 }
-
+                
                 //判断输入的参赛号和名字是否匹配
                 if(bib == '' || name == ''){
                     resultDetail.innerHTML = "请输入参赛号和名字";
@@ -90,7 +90,7 @@ var myHeaders = new Headers();
 
                     //详细成绩
                     resbtu.onclick = function(){
-                        fetch(`http://localhost:3006/api/athlete-detail?id=${eventId}&bib=${bib}`, requestOptions)
+                        fetch(`https://coco-nutssss.github.io/api/athlete-detail?id=${eventId}&bib=${bib}`, requestOptions)
                         .then(res => res.json())
                         .then(detailData => {
                             console.log(detailData);
